@@ -12,10 +12,10 @@ export async function getDashboardTabsController(req, res, next) {
     const query = req.query;
 
     return getDashboardTabsService(query)
-        .then((dashboardTab) => {
-            if (!dashboardTab) return res.status(404);
+        .then((dashboardTabs) => {
+            if (!dashboardTabs) return res.status(404);
 
-            return res.status(200).json({ dashboardTab });
+            return res.status(200).json({ dashboardTabs });
         })
         .catch((err) => {
             if (err instanceof AppError) {

@@ -4,7 +4,7 @@ import path from "path";
 import dotenv from "dotenv"
 
 const __dirname = path.resolve();
-const ENV = "production";
+const ENV = "test";
 
 dotenv.config({ 
   path: path.join(process.cwd(), `.env.${ENV}`)

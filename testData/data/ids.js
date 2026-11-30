@@ -27,6 +27,8 @@ export const userPreferencesIds = {
 
 // INVENTORIES
 export const inventoryIds = {
+    'to_do': new ObjectId("6b071c6886c2c1074bd02c62"),
+    'haikus': new ObjectId("6b071c6886c2c1074bd02c63"),
     'test_inv_1': new ObjectId('6a7511150930fd3868490c99'), 
     'test_inv_2': new ObjectId('6a7511150930fd3868490c9a'), 
     'test_inv_3': new ObjectId('6a7511150930fd3868490c9b'), 
@@ -104,6 +106,8 @@ export const commentIds = {
 
 // HISTORY
 export const historyIds = {
+    'inventory_todo_history': new ObjectId("6b071c35e08fef4214052237"),
+    'inventory_haikus_history': new ObjectId("6b071c35e08fef4214052238"),
     'inventory1_history': new ObjectId("6a7d21d34bbcae225dd3f69a"),
     'inventory2_history': new ObjectId("6a7d21d34bbcae225dd3f69b"),
     'inventory3_history': new ObjectId("6a7d21d34bbcae225dd3f69c"),

@@ -8,7 +8,7 @@ export const testUsers = [
         name: 'George',
         preferences: userPreferencesIds['gmharper'],
         dashboardTabs: [new ObjectId("6a7de95ba1251aebb264484c"), new ObjectId("6a7de95ba1251aebb264484d"), new ObjectId("6a7de95ba1251aebb264484e")],
-        inventories: [],
+        inventories: [inventoryIds["to_do"], inventoryIds["haikus"]],
         items: [...Object.values(itemIds)],
         machines: [],
         workflows: [],
