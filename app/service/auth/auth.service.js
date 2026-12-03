@@ -1,6 +1,6 @@
-import { AppError } from "../../schema/AppError";
-import { queryValidationSchema } from "../../schema/queryValidation.schema";
-import { User } from "../../schema/user.schema";
+import { AppError } from "../../schema/AppError.js";
+import { queryValidationSchema } from "../../schema/queryValidation.schema.js";
+import { User } from "../../schema/user.schema.js";
 
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";

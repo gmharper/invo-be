@@ -354,8 +354,11 @@
   },
 
   "/api/auth": {
-    "/check-username": {
-      
+    "GET /check-username": {
+      "description": "When called with a username/email query returns true or false based on wether a user exists with the given username/email"
+    },
+    "POST /login": {
+      "description": ""
     }
   }
 }
