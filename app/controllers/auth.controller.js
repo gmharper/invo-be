@@ -1,6 +1,6 @@
-import { checkUserExists } from "../models/auth.model";
+import { checkUserExists } from "../models/auth.model.js";
 
-import { AppError } from "../schema/AppError";
+import { AppError } from "../schema/AppError.js";
 
 export async function checkUserExistsController(req, res, next) {
     const { input } = req.query;

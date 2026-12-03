@@ -1,6 +1,6 @@
 import express from "express";
 
-import { checkUserExistsController } from "../controllers/auth.controller";
+import { checkUserExistsController } from "../controllers/auth.controller.js";
 
 export const authRouter = express.Router();
 
