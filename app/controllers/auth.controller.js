@@ -1,0 +1,24 @@
+import { checkUserExists } from "../models/auth.model";
+
+import { AppError } from "../schema/AppError";
+
+export async function checkUserExistsController(req, res, next) {
+    const { input } = req.query;
+
+    return checkUserExists(input)
+        .then((response) => {
+            if (response === null || response === undefined) return res.status(404).send({ err_msg: "404: Not Found" });
+
+            return res.status(200).send(response);
+        })
+        .catch((err) => {
+            if (err instanceof AppError) {
+                return res.status(err.status).json({
+                    reason: err.reason,
+                    details: err.details
+                });
+            };
+
+            next(err);
+        })
+};

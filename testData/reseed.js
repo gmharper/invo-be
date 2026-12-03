@@ -31,7 +31,7 @@ export async function seedData(type="inventories", data) {
     try { 
         const result = await db.collection(type).insertMany([...data])
     } catch (err) {
-        console.log(err);
+        //console.log(err);
     };
 };
 
@@ -52,10 +52,8 @@ export async function reseed() {
     await seedData("items", testItems);
     await seedData("machines", testMachines);
     await seedData("workflows", testWorkflows);
-    await seedData("comments", testComments);
-    await seedData("histories", testHistories);
-    await seedData("userPreferences", testUserPreferences);
+    //await seedData("comments", testComments);
+    //await seedData("histories", testHistories);
+    //await seedData("userPreferences", testUserPreferences);
     await seedData("dashboardTabs", testDashboardTabs);
 };
-
-reseed()

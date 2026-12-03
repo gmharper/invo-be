@@ -15,6 +15,7 @@ import { preferencesRouter } from "./preferencesRouter.js";
 import { dashboardTabsRouter } from "./dashboardTabsRouter.js";
 
 import { syncRouter } from "./syncRouter.js";
+import { authRouter } from "./authRouter.js";
 
 apiRouter.use("/users", usersRouter);
 apiRouter.use("/inventories", inventoriesRouter);
@@ -28,6 +29,7 @@ apiRouter.use("/preferences", preferencesRouter);
 apiRouter.use("/dashboardTabs", dashboardTabsRouter);
 
 apiRouter.use("/sync", syncRouter);
+apiRouter.use("/auth", authRouter);
 
 apiRouter.get("/", getApi);
 

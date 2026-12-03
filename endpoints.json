@@ -351,5 +351,11 @@
     "DELETE": {
       "description": "Deletes a dashboard tab by its mongodb _id from the dashboardTabs collection."
     }
+  },
+
+  "/api/auth": {
+    "/check-username": {
+      
+    }
   }
 }
