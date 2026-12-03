@@ -1,4 +1,9 @@
+import { AppError } from "../../schema/AppError";
 import { queryValidationSchema } from "../../schema/queryValidation.schema";
+import { User } from "../../schema/user.schema";
+
+import bcrypt from "bcrypt";
+import jwt from "jsonwebtoken";
 
 export async function checkUserExistsService(query) {
     const parsed = queryValidationSchema.safeParse(query);
@@ -13,4 +18,34 @@ export async function checkUserExistsService(query) {
 
             return data;
         });
+};
+
+
+export async function loginService(input, password) {
+    const user = await User.findOne({
+        $or: [
+            { username: input },
+            { email: input },
+        ],
+    }).select("+passwordHash");
+
+    if (!user) throw new AppError("Invalid username/email", 400);
+
+    const passwordMatches = await bcrypt.compare(
+        password,
+        user.passwordHash
+    );
+
+    if (!passwordMatches) {
+        throw new AppError("Invalid password", 400);
+        return { 
+            success: false,
+            user: null
+        }
+    };
+
+    return {
+        success: true,
+        user
+    };
 };

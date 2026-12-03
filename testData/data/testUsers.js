@@ -1,12 +1,15 @@
 import { ObjectId } from "mongodb";
 import { userIds, userPreferencesIds, inventoryIds, itemIds } from "./ids.js";
 
+import bcrypt from "bcrypt";
+
 export const testUsers = [
     {
         _id: userIds['gmharper'],
         username: 'gmharper',
         name: 'George',
         email: 'georgemichaelharper@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['gmharper'],
         dashboardTabs: [new ObjectId("6a7de95ba1251aebb264484c"), new ObjectId("6a7de95ba1251aebb264484d"), new ObjectId("6a7de95ba1251aebb264484e")],
         inventories: [inventoryIds["to_do"], inventoryIds["haikus"]],
@@ -22,6 +25,7 @@ export const testUsers = [
         username: 'bobafett',
         name: 'Boba Fett',
         email: 'bobafett@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['boba_fett'],
         history: new ObjectId(),
         createdAt: new Date(),
@@ -32,6 +36,7 @@ export const testUsers = [
         username: 'darth_maul',
         name: 'Darth Maul',
         email: 'darthmaul@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['darth_maul'],
         history: new ObjectId(),
         createdAt: new Date(),
@@ -42,6 +47,7 @@ export const testUsers = [
         username: 'Vader',
         name: 'Darth Vader',
         email: 'darthvader@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['darth_vader'],
         inventories: [inventoryIds['test_inv_3']],
         history: new ObjectId(),
@@ -53,6 +59,7 @@ export const testUsers = [
         username: 'jarjarOfficial',
         name: 'Jar-Jar Binks',
         email: 'jarjar@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['jar_jar'],
         history: new ObjectId(),
         createdAt: new Date(),
@@ -63,6 +70,7 @@ export const testUsers = [
         username: 'y0da',
         name: 'Yoda',
         email: 'yoda@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['yoda'],
         inventories: [inventoryIds['test_inv_1'], inventoryIds['test_inv_2']],
         history: new ObjectId(),
@@ -74,6 +82,7 @@ export const testUsers = [
         username: 'obiwan',
         name: 'Obi-wan Kenobi',
         email: 'obiwan@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['obi_wan'],
         inventories: [inventoryIds['test_inv_4'], inventoryIds['test_inv_8']],
         history: new ObjectId(),
@@ -85,6 +94,7 @@ export const testUsers = [
         username: 'palps',
         name: 'Emperor Palpatine',
         email: 'palpatine@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['palpatine'],
         inventories: [inventoryIds['test_inv_6'], inventoryIds['test_inv_7']],
         history: new ObjectId(),
@@ -96,6 +106,7 @@ export const testUsers = [
         username: 'anakinS',
         name: 'Anakin Skywalker',
         email: 'anakin@gmail.com',
+        passwordHash: await bcrypt.hash("mypassword", 10),
         preferences: userPreferencesIds['anakin'],
         inventories: [inventoryIds['test_inv_5']],
         history: new ObjectId(),
