@@ -19,7 +19,7 @@ export const UserZSchema = z.object({
 
     preferences: ObjectIdSchema.optional(),
     links: z.array({ type:z.string(), value:z.string() }).optional(),
-    savedUrls: z.array({ url:z.string(), name:z.string(), description:z.string() }).optional(),
+    savedUrls: z.array(z.array(z.string(), { url:z.string(), name:z.string(), description:z.string() })).optional(),
     dashboardTabs: z.array(ObjectIdSchema).optional(),
 
     inventories: z.array(ObjectIdSchema).optional(),
@@ -64,7 +64,7 @@ export const UserMSchema = new mongoose.Schema({
         { "type":String, "value":String }
     ],
     savedUrls: [
-        { "url":String, "name":String, "description":String }
+        [ String, { "url":String, "name":String, "description":String }]
     ],
     dashboardTabs: [
         { type:Schema.Types.ObjectId, ref:'DashboardTab' }

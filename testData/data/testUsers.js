@@ -16,6 +16,10 @@ export const testUsers = [
         items: [...Object.values(itemIds)],
         machines: [],
         workflows: [],
+        savedUrls: [
+            ['dnd', { url:'', name:'DnD', description:'A list of spells from the dnd api.' }], 
+            ['abba', { url:'https://itunes.apple.com/lookup?id=372976', name:'Abba', description:'A list of songs by Abba from the itunes api.'}], 
+        ],
         history: new ObjectId(),
         createdAt: new Date(),
         updatedAt: new Date()

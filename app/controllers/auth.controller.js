@@ -25,7 +25,6 @@ export async function checkUserExistsController(req, res, next) {
 };
 
 export async function loginController(req, res, next) {
-    console.log(req.body)
     const { input, password } = req.body
 
     await loginService(input, password)
