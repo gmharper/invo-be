@@ -27,7 +27,9 @@ export async function loginService(input, password) {
             { username: input },
             { email: input },
         ],
-    }).select("+passwordHash");
+    })
+        .select("+passwordHash")
+        .lean()
 
     if (!user) throw new AppError("Invalid username/email", 400);
 
