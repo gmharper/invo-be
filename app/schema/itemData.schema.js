@@ -1,6 +1,6 @@
 import z from "zod";
 import mongoose, { model, Schema } from "mongoose";
-import { ObjectIdSchema } from "./z";
+import { ObjectIdSchema } from "./z.js";
 
 // ZOD
 const ItemDataPropsSchema = z.object({
