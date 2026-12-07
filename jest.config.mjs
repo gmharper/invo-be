@@ -13,7 +13,9 @@ export default defineConfig({
     //"**/__tests__/comments/*",
     //"**/__tests__/history/*",
     //"**/__tests__/userPreferences/*",
-    "**/__tests__/auth/*",
+    //"**/__tests__/tables/*",
+    "**/__tests__/itemData/*",
+    //"**/__tests__/auth/*",
     //"**/__tests__/routes/**/*.test.[jt]s?(x)"
   ],
   transform: {

@@ -1,7 +1,6 @@
-import mongoose, { model, Schema } from "mongoose";
 import { z } from "zod";
-import { ObjectIdSchema, UnixSchema } from "./z.js";
-import { ObjectId } from "mongodb";
+import mongoose, { model, Schema } from "mongoose";
+import { ObjectIdSchema } from "./z.js";
 
 // ZOD SCHEMA
 export const ItemZSchema = z.object({
@@ -20,6 +19,7 @@ export const ItemZSchema = z.object({
     linkedFrom: ObjectIdSchema.nullable().optional(),
     clonedFrom: ObjectIdSchema.nullable().optional(),
     
+    data: z.array(z.array([ObjectIdSchema, z.object({ 'name':z.string(), 'type':z.string(), 'path':z.string().nullable() })])),
     text: ObjectIdSchema.nullable().optional(),
     json: ObjectIdSchema.nullable().optional(),
     table: ObjectIdSchema.nullable().optional(),
@@ -46,9 +46,7 @@ export const ItemMSchema = new mongoose.Schema({
     permissions: Number,
     priority: Number,
     
-    text: { type:Schema.Types.ObjectId, ref:"ItemText", default:null },
-    json: { type:Schema.Types.ObjectId, ref:"ItemJson", default:null },
-    table: { type:Schema.Types.ObjectId, ref:"ItemTable", default:null },
+    data: [[Schema.Types.ObjectId, { 'name':String, 'type':String, 'path':{ type:String, default:null } }]],
 
     linkedFrom: { type:Schema.Types.ObjectId, ref:"Item" },
     clonedFrom: { type:Schema.Types.ObjectId, ref:"Item" },

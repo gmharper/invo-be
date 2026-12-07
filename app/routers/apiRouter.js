@@ -14,6 +14,9 @@ import { commentsRouter } from "./commentsRouter.js";
 import { preferencesRouter } from "./preferencesRouter.js";
 import { dashboardTabsRouter } from "./dashboardTabsRouter.js";
 
+import { tablesRouter } from "./tablesRouter.js";
+import { itemDataRouter } from "./itemDataRouter.js";
+
 import { syncRouter } from "./syncRouter.js";
 import { authRouter } from "./authRouter.js";
 
@@ -27,6 +30,9 @@ apiRouter.use("/history", historiesRouter);
 apiRouter.use("/comments", commentsRouter);
 apiRouter.use("/preferences", preferencesRouter);
 apiRouter.use("/dashboardTabs", dashboardTabsRouter);
+
+apiRouter.use("/tables", tablesRouter);
+apiRouter.use("/itemData", itemDataRouter);
 
 apiRouter.use("/sync", syncRouter);
 apiRouter.use("/auth", authRouter);

@@ -85,6 +85,7 @@ export async function postUserController(req, res, next) {
         });
 };
 
+
 export async function patchUserController(req, res, next) {
     const { userId } = req.params;
     const patch = req.body;

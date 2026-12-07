@@ -41,14 +41,19 @@ export const inventoryIds = {
 
 // ITEMS
 export const itemIds = {
-    'test_item_1': new ObjectId('6a75f0845a9a13e26ba49314'),
-    'test_item_2': new ObjectId('6a75f0845a9a13e26ba49315'),
-    'test_item_3': new ObjectId('6a75f0845a9a13e26ba49316'),
-    'test_item_4': new ObjectId('6a75f0845a9a13e26ba49317'),
-    'test_item_5': new ObjectId('6a75f0845a9a13e26ba49318'),
-    'test_item_6': new ObjectId('6a75f0845a9a13e26ba49319'),
-    'test_item_7': new ObjectId('6a75f0845a9a13e26ba4931a'),
-    'test_item_8': new ObjectId('6a75f0845a9a13e26ba4931b')
+    'test_item_any_1': new ObjectId('6b16d94318ca916ab60a52b1'),
+    'test_item_any_2': new ObjectId('6b16d94318ca916ab60a52b2'),
+    'test_item_any_3': new ObjectId('6b16d94318ca916ab60a52b3'),
+    'test_item_any_4': new ObjectId('6b16d94318ca916ab60a52b4'),
+    'test_item_text_1': new ObjectId('6a75f0845a9a13e26ba49314'),
+    'test_item_text_2': new ObjectId('6a75f0845a9a13e26ba49315'),
+    'test_item_json_1': new ObjectId('6a75f0845a9a13e26ba49316'),
+    'test_item_json_2': new ObjectId('6a75f0845a9a13e26ba49317'),
+    'test_item_json_3': new ObjectId('6b171ea562804ce353a6791c'),
+    'test_item_table_1': new ObjectId('6a75f0845a9a13e26ba49318'),
+    'test_item_table_2': new ObjectId('6a75f0845a9a13e26ba49319'),
+    'test_item_api_1': new ObjectId('6a75f0845a9a13e26ba4931a'),
+    'test_item_api_2': new ObjectId('6a75f0845a9a13e26ba4931b')
 };
 
 // MACHINES
@@ -124,3 +129,32 @@ export const dashboardTabIds = {
     'dashboardtab2': new ObjectId("6a7de95ba1251aebb264484d"),
     'dashboardtab3': new ObjectId("6a7de95ba1251aebb264484e")
 };
+
+
+// TEXT
+export const textIds = {
+    'itemText1': new ObjectId('6b16d84f7471fd01e513254d'),
+    'itemText2': new ObjectId('6b16d84f7471fd01e513254e')
+};
+
+// JSON
+export const jsonIds = {
+    'itemJson1': new ObjectId('6b16d84f7471fd01e513254f'),
+    'itemJson2': new ObjectId('6b16d860703c448ee0758fb1'),
+    'itemJson3': new ObjectId('6b171d8b81eaf4b5c18ff623')
+};
+
+// TABLES
+export const tableIds = {
+    'dogs': new ObjectId('6b16d860703c448ee0758fb2'),
+    'cars': new ObjectId('6b16d860703c448ee0758fb3')
+};
+
+// API
+export const apiIds = {
+    'itemApi1': new ObjectId('6b16d872e3f0be2d51273af3'),
+    'itemApi2': new ObjectId('6b16d872e3f0be2d51273af4'),
+    'itemApi3': new ObjectId('6b16daba4950d68fd148c64f'),
+    'itemApi4': new ObjectId('6b16daba4950d68fd148c650')
+};
+

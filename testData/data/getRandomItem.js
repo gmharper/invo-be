@@ -29,6 +29,7 @@ export const generateRandomItems = (count = 100) => {
     return {
       _id: new ObjectId(),
       name: randomWord(),
+      type: 'any',
       description: randomSentence(),
       color: randomHexColor(),
       author: userId,

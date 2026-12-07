@@ -9,11 +9,14 @@ import { testComments } from "./data/testComments.js";
 import { testHistories } from "./data/testHistories.js";
 import { testUserPreferences } from "./data/testUserPreferences.js";
 import { testDashboardTabs } from "./data/testDashboardTabs.js";
+import { testTables } from "./data/testTables.js";
+import { testJson } from "./data/testJson.js";
 
 export async function deleteData (type) {
     if (![
         "users", "inventories", "items", "machines", "workflows", "nodegroups", 
-        "comments", "histories", "userPreferences", "dashboardTabs"
+        "comments", "histories", "userPreferences", "dashboardTabs",
+        "tables", "itemData"
     ].includes(type)) return;
 
     const db = await connectDB();
@@ -23,7 +26,8 @@ export async function deleteData (type) {
 export async function seedData(type="inventories", data) {
     if (![
         "users", "inventories", "items", "machines", "workflows", "nodegroups", 
-        "comments", "histories", "userPreferences", "dashboardTabs"
+        "comments", "histories", "userPreferences", "dashboardTabs",
+        "tables", "itemData"
     ].includes(type)) return;
 
     const db = await connectDB();
@@ -46,6 +50,8 @@ export async function reseed() {
     await deleteData("histories");
     await deleteData("userPreferences");
     await deleteData("dashboardTabs");
+    await deleteData("tables");
+    await deleteData("itemData");
     
     await seedData("users", testUsers);
     await seedData("inventories", testInventories);
@@ -56,4 +62,6 @@ export async function reseed() {
     //await seedData("histories", testHistories);
     //await seedData("userPreferences", testUserPreferences);
     await seedData("dashboardTabs", testDashboardTabs);
+    await seedData("tables", testTables);
+    await seedData("itemData", testJson);
 };

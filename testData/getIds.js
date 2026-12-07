@@ -10,4 +10,4 @@ function generateIds(count) {
     return ids;
 };
 
-console.log(generateIds(3));
+console.log(generateIds(4));
