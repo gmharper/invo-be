@@ -80,6 +80,14 @@ export const workflowIds = {
     'test_workflow_8': new ObjectId('6a75f751f94ae4c1e49ca9ba')
 };
 
+// INSIGHTS
+export const insightIds = {
+    'test_insight_1': new ObjectId('6b1c2f287fdc7b5824cd58f6'),
+    'test_insight_2': new ObjectId('6b1c2f287fdc7b5824cd58f7'),
+    'test_insight_3': new ObjectId('6b1c2f287fdc7b5824cd58f8'),
+    'test_insight_4': new ObjectId('6b1c2f287fdc7b5824cd58f9')
+};
+
 
 // COMMENTS
 export const commentIds = {

@@ -32,6 +32,12 @@ import { postWorkflowService } from "./workflow/postWorkflow.service.js";
 import { patchWorkflowService } from "./workflow/patchWorkflow.service.js";
 import { deleteWorkflowService } from "./workflow/deleteWorkflow.service.js";
 
+// INSIGHT
+import { getInsightsService, getInsightService } from "./insight/getInsight.service.js";
+import { postInsightService } from "./insight/postInsight.service.js";
+import { patchInsightService } from "./insight/patchInsight.service.js";
+import { deleteInsightService } from "./insight/deleteInsight.service.js";
+
 // DASHBOARD TABS
 import { getDashboardTabsService, getDashboardTabService } from "./dashboardTab/getDashboardTab.service.js";
 import { postDashboardTabService } from "./dashboardTab/postDashboardTab.service.js";
@@ -67,6 +73,7 @@ export {
     getItemsService, getItemService, postItemService, patchItemService, deleteItemService,
     getMachinesService, getMachineService, postMachineService, patchMachineService, deleteMachineService,
     getWorkflowsService, getWorkflowService, postWorkflowService, patchWorkflowService, deleteWorkflowService,
+    getInsightsService, getInsightService, postInsightService, patchInsightService, deleteInsightService,
     getDashboardTabsService, getDashboardTabService, postDashboardTabService, patchDashboardTabService, deleteDashboardTabService,
     getCommentsService, getCommentService, postCommentService, patchCommentService, deleteCommentService,
     getHistoryService, appendHistoryService, trimHistoryService,

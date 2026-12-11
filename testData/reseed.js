@@ -5,6 +5,7 @@ import { testInventories } from "./data/testInventories.js";
 import { testItems } from "./data/testItems.js";
 import { testMachines } from "./data/testMachines.js";
 import { testWorkflows } from "./data/testWorkflows.js";
+import { testInsights } from "./data/testInsights.js";
 import { testComments } from "./data/testComments.js";
 import { testHistories } from "./data/testHistories.js";
 import { testUserPreferences } from "./data/testUserPreferences.js";
@@ -14,7 +15,7 @@ import { testJson } from "./data/testJson.js";
 
 export async function deleteData (type) {
     if (![
-        "users", "inventories", "items", "machines", "workflows", "nodegroups", 
+        "users", "inventories", "items", "machines", "workflows", "nodegroups", "insights",
         "comments", "histories", "userPreferences", "dashboardTabs",
         "tables", "itemData"
     ].includes(type)) return;
@@ -25,7 +26,7 @@ export async function deleteData (type) {
 
 export async function seedData(type="inventories", data) {
     if (![
-        "users", "inventories", "items", "machines", "workflows", "nodegroups", 
+        "users", "inventories", "items", "machines", "workflows", "nodegroups", "insights",
         "comments", "histories", "userPreferences", "dashboardTabs",
         "tables", "itemData"
     ].includes(type)) return;
@@ -46,6 +47,7 @@ export async function reseed() {
     await deleteData("items");
     await deleteData("machines");
     await deleteData("workflows");
+    await deleteData("insights");
     await deleteData("comments");
     await deleteData("histories");
     await deleteData("userPreferences");
@@ -58,6 +60,7 @@ export async function reseed() {
     await seedData("items", testItems);
     await seedData("machines", testMachines);
     await seedData("workflows", testWorkflows);
+    await seedData("insights", testInsights);
     //await seedData("comments", testComments);
     //await seedData("histories", testHistories);
     //await seedData("userPreferences", testUserPreferences);

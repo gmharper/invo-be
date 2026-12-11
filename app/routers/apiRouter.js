@@ -8,6 +8,7 @@ import { inventoriesRouter } from "./inventoriesRouter.js";
 import { itemsRouter } from "./itemsRouter.js";
 import { machinesRouter } from "./machinesRouter.js";
 import { workflowsRouter } from "./workflowsRouter.js";
+import { insightsRouter } from "./insightsRouter.js";
 
 import { historiesRouter } from "./historiesRouter.js";
 import { commentsRouter } from "./commentsRouter.js";
@@ -19,12 +20,14 @@ import { itemDataRouter } from "./itemDataRouter.js";
 
 import { syncRouter } from "./syncRouter.js";
 import { authRouter } from "./authRouter.js";
+import { chatRouter } from "./chatRouter.js";
 
 apiRouter.use("/users", usersRouter);
 apiRouter.use("/inventories", inventoriesRouter);
 apiRouter.use("/items", itemsRouter);
 apiRouter.use("/machines", machinesRouter);
 apiRouter.use("/workflows", workflowsRouter);
+apiRouter.use("/insights", insightsRouter)
 
 apiRouter.use("/history", historiesRouter);
 apiRouter.use("/comments", commentsRouter);
@@ -36,6 +39,7 @@ apiRouter.use("/itemData", itemDataRouter);
 
 apiRouter.use("/sync", syncRouter);
 apiRouter.use("/auth", authRouter);
+apiRouter.use("/chat", chatRouter);
 
 apiRouter.get("/", getApi);
 

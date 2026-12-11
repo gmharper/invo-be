@@ -3,7 +3,6 @@ import { queryValidationSchema } from "../../schema/queryValidation.schema.js";
 import { User } from "../../schema/user.schema.js";
 
 import bcrypt from "bcrypt";
-import jwt from "jsonwebtoken";
 
 export async function checkUserExistsService(query) {
     const parsed = queryValidationSchema.safeParse(query);
