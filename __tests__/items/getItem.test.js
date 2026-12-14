@@ -54,7 +54,7 @@ describe("GET /api/items?author=6a75f003ada1ee425aa74af9", () => {
                 expect(res.body.items.length).toEqual(108)
             })
     })
-})
+});
 
 
 ///////////////////////////////////////

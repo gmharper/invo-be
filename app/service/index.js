@@ -55,13 +55,13 @@ import { getHistoryService } from "./history/getHistory.service.js";
 import { appendHistoryService, trimHistoryService } from "./history/patchHistory.service.js";
 
 // TABLE
-import { getTableService } from "./table/getTable.service.js";
+import { getTablesService, getTableService } from "./table/getTable.service.js";
 import { postTableService } from "./table/postTable.service.js";
 import { patchTableService } from "./table/patchTable.service.js";
 import { deleteTableService } from "./table/deleteTable.service.js";
 
 // ITEM DATA
-import { getItemDataService } from "./itemData/getItemData.service.js";
+import { getItemsDataService, getItemDataService } from "./itemData/getItemData.service.js";
 import { postItemDataService } from "./itemData/postItemData.service.js";
 import { patchItemDataService } from "./itemData/patchItemData.service.js";
 import { deleteItemDataService } from "./itemData/deleteItemData.service.js";
@@ -77,6 +77,6 @@ export {
     getDashboardTabsService, getDashboardTabService, postDashboardTabService, patchDashboardTabService, deleteDashboardTabService,
     getCommentsService, getCommentService, postCommentService, patchCommentService, deleteCommentService,
     getHistoryService, appendHistoryService, trimHistoryService,
-    getItemDataService, postItemDataService, patchItemDataService, deleteItemDataService,
-    getTableService, postTableService, patchTableService, deleteTableService
+    getItemsDataService, getItemDataService, postItemDataService, patchItemDataService, deleteItemDataService,
+    getTablesService, getTableService, postTableService, patchTableService, deleteTableService
 };

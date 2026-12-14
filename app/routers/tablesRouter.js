@@ -3,6 +3,7 @@ import express from "express";
 export const tablesRouter = express.Router();
 
 import {
+    getTablesController,
     getTableController,
     postTableController,
     patchTableController,
@@ -10,6 +11,7 @@ import {
 } from "../controllers/table.controller.js";
 
 tablesRouter.route("/")
+    .get(getTablesController)
     .post(postTableController)
 
 // /itemsData/:itemDataId

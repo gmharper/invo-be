@@ -1,5 +1,26 @@
 import { Table } from "../schema/itemTable.schema.js";
 
+export async function getTables(props) {
+    const total = await Table.countDocuments();
+
+    const { sort, order, limit, p, author } = props;
+
+    let query = Table.find(author ? { author } : {}).sort({ [sort]:order });
+
+    if (!author) {
+        query = query.skip(p * limit).limit(limit)
+    };
+
+    const tables = await query.lean()
+
+    return {
+        total,
+        totalPages: Math.ceil(total / limit),
+        tables
+    };
+};
+
+
 export async function getTable(id) {
     const table = await Table.findOne({ _id:id })
         .lean();

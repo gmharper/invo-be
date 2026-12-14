@@ -1,4 +1,4 @@
-import { tableIds } from "./ids.js";
+import { tableIds, userIds } from "./ids.js";
 
 const defaultProps = {
     view: 'table',
@@ -25,7 +25,10 @@ export const testTables = [
             ['german_shepherd', 'German Shepherd'],
             ['beagle', 'Beagle'],
             ['golden_retriever', 'Golden Retriever']
-        ]
+        ],
+        author: userIds['gmharper'],
+        createdAt: new Date(),
+        updatedAt: new Date()
     },
     {
         _id: tableIds['cars'],
@@ -42,6 +45,9 @@ export const testTables = [
             ['rolls_royce', 'Rolls Royce'],
             ['audi', 'Audi'],
             ['volkswagen', 'Volkswagen']
-        ]
+        ],
+        author: userIds['gmharper'],
+        createdAt: new Date(),
+        updatedAt: new Date()
     }
 ];

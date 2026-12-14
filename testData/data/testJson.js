@@ -1,4 +1,4 @@
-import { jsonIds } from "./ids.js"
+import { jsonIds, userIds } from "./ids.js"
 
 export const testJson = [
     {
@@ -60,7 +60,10 @@ export const testJson = [
                 {"wrapperType":"artist", "artistType":"Artist", "artistName":"Abba Collabs Studio", "artistLinkUrl":"https://music.apple.com/us/artist/abba-collabs-studio/1750612452?uo=4", "artistId":1750612452, "primaryGenreName":"Christian", "primaryGenreId":22}, 
                 {"wrapperType":"artist", "artistType":"Artist", "artistName":"Bar Abba", "artistLinkUrl":"https://music.apple.com/us/artist/bar-abba/1525023433?uo=4", "artistId":1525023433, "primaryGenreName":"Hip-Hop/Rap", "primaryGenreId":18}, 
                 {"wrapperType":"artist", "artistType":"Artist", "artistName":"The Abba-Fever Tribute Show", "artistLinkUrl":"https://music.apple.com/us/artist/the-abba-fever-tribute-show/515993212?uo=4", "artistId":515993212, "primaryGenreName":"Pop", "primaryGenreId":14}]
-            }
+            },
+        author: userIds['gmharper'],
+        createdAt: new Date(),
+        updatedAt: new Date()
     },
     {
         _id: jsonIds['itemJson2'],
@@ -201,10 +204,14 @@ export const testJson = [
                 }
                 }
             }
-            }
+        },
+        author: userIds['gmharper'],
+        createdAt: new Date(),
+        updatedAt: new Date()
     },
     {
         _id: jsonIds['itemJson3'],
+        name: 'Item Json 3',
         props: {
             view: 'json',
             show_path: false
@@ -342,6 +349,9 @@ export const testJson = [
                 }
                 }
             }
-        }
+        },
+        author: userIds['gmharper'],
+        createdAt: new Date(),
+        updatedAt: new Date()
     }
 ];

@@ -3,6 +3,7 @@ import express from "express";
 export const itemDataRouter = express.Router();
 
 import {
+    getItemsDataController,
     getItemDataController,
     postItemDataController,
     patchItemDataController,
@@ -10,6 +11,7 @@ import {
 } from "../controllers/itemData.controller.js";
 
 itemDataRouter.route("/")
+    .get(getItemsDataController)
     .post(postItemDataController)
 
 // /itemsData/:itemDataId

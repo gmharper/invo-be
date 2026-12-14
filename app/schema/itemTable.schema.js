@@ -42,7 +42,10 @@ export const TableZSchema = z.object({
     rows: z.array(RowSchema).optional(),
     columns: z.array(ColumnSchema).optional(),
     cells: z.array(z.array(CellSchema)).optional(),
-    entries: z.array(z.array(z.any())).optional()
+    entries: z.array(z.array(z.any())).optional(),
+    author: ObjectIdSchema.optional(),
+    createdAt: z.coerce.date().optional(),
+    updatedAt: z.coerce.date().default(new Date())
 });
 
 // MONGOOSE
@@ -69,7 +72,10 @@ export const TableMSchema = new mongoose.Schema({
         linethrough: { type:Boolean, default:false },
         comment: { type:String, default:null },
     }]],
-    entries: [[Schema.Types.Mixed]]
+    entries: [[Schema.Types.Mixed]],
+    author: { type:Schema.Types.ObjectId, required:true },
+    createdAt: { type:Date, required:true },
+    updatedAt: { type:Date, default: new Date(), required:true }
 });
 
 export const Table = model("Table", TableMSchema);

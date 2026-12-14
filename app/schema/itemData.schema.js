@@ -14,9 +14,12 @@ export const defaultItemDataProps = {
 };
 
 export const ItemDataZSchema = z.object({
-    _id: ObjectIdSchema,
+    _id: ObjectIdSchema.optional(),
     props: ItemDataPropsSchema.optional(),
-    value: z.object().nullable().optional()
+    value: z.object().nullable().optional(),
+    author: ObjectIdSchema.optional(),
+    createdAt: z.coerce.date().optional(),
+    updatedAt: z.coerce.date().default(new Date())
 });
 
 
@@ -27,7 +30,10 @@ export const ItemDataMSchema = new mongoose.Schema({
         'view': String,
         'show_path': Boolean
     },
-    value: Schema.Types.Mixed
+    value: Schema.Types.Mixed,
+    author: { type:Schema.Types.ObjectId, required:true },
+    createdAt: { type:Date, required:true },
+    updatedAt: { type:Date, default: new Date(), required:true }
 });
 
 export const ItemData = model("ItemData", ItemDataMSchema, "itemData");
