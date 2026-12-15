@@ -20,9 +20,7 @@ export const ItemZSchema = z.object({
     clonedFrom: ObjectIdSchema.nullable().optional(),
     
     data: z.array(z.array([ObjectIdSchema, z.object({ 'name':z.string(), 'type':z.string(), 'path':z.string().nullable() })])),
-    text: ObjectIdSchema.nullable().optional(),
-    json: ObjectIdSchema.nullable().optional(),
-    table: ObjectIdSchema.nullable().optional(),
+    selectedData: ObjectIdSchema.nullable().optional(),
 
     tags: z.array(z.string()).optional(),
     author: ObjectIdSchema.optional(),
@@ -47,6 +45,7 @@ export const ItemMSchema = new mongoose.Schema({
     priority: Number,
     
     data: [[Schema.Types.ObjectId, { 'name':String, 'type':String, 'path':{ type:String, default:null } }]],
+    selectedData: { type:Schema.Types.ObjectId, default:null },
 
     linkedFrom: { type:Schema.Types.ObjectId, ref:"Item" },
     clonedFrom: { type:Schema.Types.ObjectId, ref:"Item" },
